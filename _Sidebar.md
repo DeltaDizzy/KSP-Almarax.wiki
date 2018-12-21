@@ -1,3 +1,3 @@
 * Home
 ***
-* Golos
+* [Golos](https://github.com/DeltaDizzy/AsteriosExplorations/wiki/Golos)
